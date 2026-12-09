@@ -1,0 +1,22 @@
+{
+ "mix": {
+  "test": {
+   "arabizi": 0.0,
+   "en": 0.36375,
+   "gulf": 0.0475,
+   "msa": 0.58875
+  },
+  "next_quarter": {
+   "arabizi": 0.0925,
+   "en": 0.2475,
+   "gulf": 0.34625,
+   "msa": 0.31375
+  }
+ },
+ "summary": {
+  "accuracy_test": 0.98,
+  "accuracy_next": 0.8475,
+  "ece_test": 0.0772654022829824,
+  "ece_next": 0.1243227626750687
+ }
+}

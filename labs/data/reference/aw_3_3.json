@@ -1,0 +1,7 @@
+{
+ "eval_format": 0.9,
+ "natural": 0.7,
+ "gap": 0.2,
+ "low": 0.075,
+ "high": 0.325
+}

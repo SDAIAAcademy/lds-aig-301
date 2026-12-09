@@ -1,0 +1,2 @@
+# Colab already ships numpy, pandas, scipy, scikit-learn and matplotlib.
+fairlearn>=0.13

@@ -1,0 +1,26 @@
+[
+ {
+  "system": "fraud_alert",
+  "base_rate_gap": 0.058,
+  "selection_gap": 0.0695,
+  "tpr_gap": 0.16878139043087495,
+  "fpr_gap": 0.0440916680783099,
+  "calibration_gap": 0.026484210526315777
+ },
+ {
+  "system": "hardship_outreach",
+  "base_rate_gap": 0.10650000000000001,
+  "selection_gap": 0.19100000000000003,
+  "tpr_gap": 0.2598615205319805,
+  "fpr_gap": 0.13807966810814612,
+  "calibration_gap": 0.034778278688524566
+ },
+ {
+  "system": "leadership_nomination",
+  "base_rate_gap": 0.11549999999999999,
+  "selection_gap": 0.248,
+  "tpr_gap": 0.2880283138015097,
+  "fpr_gap": 0.19157312933170595,
+  "calibration_gap": 0.02173527950310561
+ }
+]

@@ -1,0 +1,482 @@
+[
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 0.1,
+  "contaminated": false
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.45454545454545453,
+  "contaminated": false
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 0.1,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.0,
+  "contaminated": false
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 0.0,
+  "contaminated": false
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 0.45454545454545453,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.1,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.1,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 0.1,
+  "contaminated": false
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.1,
+  "contaminated": false
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 0.0,
+  "contaminated": false
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.1,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.1,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.1,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.0,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 0.1,
+  "contaminated": false
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 0.0,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 0.1,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 0.0,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.45454545454545453,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 0.1,
+  "contaminated": false
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.1,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.0,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.1,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.1,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.1,
+  "contaminated": false
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.45454545454545453,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.1,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.1,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ },
+ {
+  "overlap": 0.4,
+  "contaminated": false
+ },
+ {
+  "overlap": 1.0,
+  "contaminated": true
+ },
+ {
+  "overlap": 0.18181818181818182,
+  "contaminated": false
+ }
+]

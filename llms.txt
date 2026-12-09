@@ -1,0 +1,47 @@
+# تقييم النماذج والأنظمة: أدلة الإنصاف والمتانة والسلامة
+
+> ينتج أدلة الإنصاف والمتانة والسلامة بنفسه، ويدقق أدلة المورّد، ويوصي بالموافقة المشروطة أو بالرفض. مقرر من أكاديمية سدايا، الرمز LDS-AIG-301، الإصدار 2027.1.0، بالعربية.
+
+كل شريحة عنوان مثل "#### [day1#slide-id] العنوان": استشهد بالشرائح بهذا المعرّف، وكل استشهاد رابط (slides/day1.html#slide-id). هذه الملفات هي ما يراه المشارك: لا ملاحظات المدرّب فيها ولا مفاتيح الإجابة.
+
+## المقرر
+
+- [صفحة المقرر](https://sdaiaacademy.github.io/lds-aig-301/index.md): نظرة عامة ونواتج التعلم والجدول والمختبرات؛ الصفحة نفسها https://sdaiaacademy.github.io/lds-aig-301/index.html
+- [المقرر كاملًا](https://sdaiaacademy.github.io/lds-aig-301/llms-full.txt): كل وحدة وجلسة وشريحة في ملف واحد، نحو 23,245 من الوحدات النصية
+- [أسئلة التدريب](https://sdaiaacademy.github.io/lds-aig-301/practice.html): أسئلة تختبر بها نفسك، مع تعليل بعد كل إجابة
+
+## الشرائح
+
+- [اليوم 1: الأدلة التي يحتاج إليها الضمان](https://sdaiaacademy.github.io/lds-aig-301/slides/day1.md): الاستخدام المقصود ومستوى المخاطر وقوة الأدلة، والفجوة بين الاختبار والإنتاج، ومعايير الإنصاف، والفئات الصغيرة بفتراتها؛ الجلسات: ما يحتاج إليه الضمان من التقييم، من نتيجة الاختبار إلى السلوك بعد النشر، معايير الإنصاف الجماعية وعدم توافقها، الفئات الفرعية الصغيرة والفترات؛ الصفحة: https://sdaiaacademy.github.io/lds-aig-301/slides/day1.html؛ نحو 6,501 من الوحدات النصية
+- [اليوم 2: الإنصاف والاعتمادية عند التغير](https://sdaiaacademy.github.io/lds-aig-301/slides/day2.md): الشرائح المتقاطعة والمتغيرات الوكيلة، والتخفيف وآثاره، وتغير التوزيع، والاضطراب باللهجات والإملاء؛ الجلسات: الشرائح المتقاطعة والمتغيرات الوكيلة والبيانات الحساسة، خيارات التخفيف وآثارها الجانبية، تغير التوزيع والانحراف الزمني، الاضطراب وعدم اليقين وحالات الإجهاد؛ الصفحة: https://sdaiaacademy.github.io/lds-aig-301/slides/day2.html؛ نحو 5,224 من الوحدات النصية
+- [اليوم 3: الأنظمة التوليدية وأدلة المورّد](https://sdaiaacademy.github.io/lds-aig-301/slides/day3.md): فئات الضرر ومجموعات الاختبار والاستناد، والمصحح المعايَر بالبشر، والتلوث والوعي بالاختبار، وتدقيق تقرير المورّد؛ الجلسات: فئات الضرر ومجموعة الاختبار والاستناد، المصحح المعايَر ونتائج الفرق الحمراء، التلوث والوعي بالاختبار وبطاقات النماذج، تقارير الموردين وطلب الأدلة الناقصة؛ الصفحة: https://sdaiaacademy.github.io/lds-aig-301/slides/day3.html؛ نحو 4,823 من الوحدات النصية
+- [اليوم 4: من النتائج إلى القرار](https://sdaiaacademy.github.io/lds-aig-301/slides/day4.md): عتبات التحمل وشروط الموافقة، والمراقبة بعد النشر، وتقرير التقييم وبطاقة النموذج وبيان الإنصاف، والدفاع عن التوصية؛ الجلسات: عتبات التحمل وشروط الموافقة، متطلبات المراقبة، تقرير التقييم وبطاقة النموذج وبيان الإنصاف، الدفاع عن التوصية؛ الصفحة: https://sdaiaacademy.github.io/lds-aig-301/slides/day4.html؛ نحو 4,692 من الوحدات النصية
+- [المشروع الختامي: عروض المشروع الختامي](https://sdaiaacademy.github.io/lds-aig-301/slides/capstone.md): عرض لكل مشارك 10 دقائق ودفاع 10 دقائق في لجنتين متوازيتين، يعيد فيه تشغيل اختبار بمعلَّمة يختارها المقيّم؛ الصفحة: https://sdaiaacademy.github.io/lds-aig-301/slides/capstone.html؛ نحو 1,270 من الوحدات النصية
+
+## المختبرات
+
+- [المختبر 1.1: خطة الأدلة للأنظمة الثلاثة](https://sdaiaacademy.github.io/lds-aig-301/labs/D1_1_evidence_plan.ipynb): اليوم 1، الجلسة 1، 40 دقيقة
+- [المختبر 1.2: فجوة الاختبار والإنتاج وحدود التفسير](https://sdaiaacademy.github.io/lds-aig-301/labs/D1_2_test_to_production.ipynb): اليوم 1، الجلسة 2، 35 دقيقة
+- [المختبر 1.3: ثلاثة أنظمة قرار ومعيار لكل منها](https://sdaiaacademy.github.io/lds-aig-301/labs/D1_3_three_systems.ipynb): اليوم 1، الجلسة 3، 40 دقيقة
+- [المختبر 1.4: مقاييس الفئات الفرعية مع فترات bootstrap](https://sdaiaacademy.github.io/lds-aig-301/labs/D1_4_subgroup_intervals.ipynb): اليوم 1، الجلسة 4، 35 دقيقة
+- [المختبر 2.1: الشرائح المتقاطعة وتسمية التحيز](https://sdaiaacademy.github.io/lds-aig-301/labs/D2_1_intersections.ipynb): اليوم 2، الجلسة 1، 40 دقيقة
+- [المختبر 2.2: معياران وتخفيف واحد في فرز المتقدمين](https://sdaiaacademy.github.io/lds-aig-301/labs/D2_2_mitigation.ipynb): اليوم 2، الجلسة 2، 35 دقيقة
+- [المختبر 2.3: اختبار تغير التوزيع على مصنف الطلبات](https://sdaiaacademy.github.io/lds-aig-301/labs/D2_3_shift.ipynb): اليوم 2، الجلسة 3، 40 دقيقة
+- [المختبر 2.4: سجل اختبار الاضطراب باللهجات والإملاء](https://sdaiaacademy.github.io/lds-aig-301/labs/D2_4_perturbation.ipynb): اليوم 2، الجلسة 4، 35 دقيقة
+- [المختبر 3.1: معدلات الاجتياز لكل فئة ضرر](https://sdaiaacademy.github.io/lds-aig-301/labs/D3_1_harm_rates.ipynb): اليوم 3، الجلسة 1، 40 دقيقة
+- [المختبر 3.2: معايرة المصحح بخمسين وسمًا بشريًا](https://sdaiaacademy.github.io/lds-aig-301/labs/D3_2_grader_calibration.ipynb): اليوم 3، الجلسة 2، 35 دقيقة
+- [المختبر 3.3: فحص ادعاءات المورّد](https://sdaiaacademy.github.io/lds-aig-301/labs/D3_3_supplier_claims.ipynb): اليوم 3، الجلسة 3، 40 دقيقة
+- [المختبر 3.4: مذكرة تدقيق تقرير المورّد](https://sdaiaacademy.github.io/lds-aig-301/labs/D3_4_audit_memo.ipynb): اليوم 3، الجلسة 4، 35 دقيقة
+- [المختبر 4.1: جدول العتبات وشروط الموافقة](https://sdaiaacademy.github.io/lds-aig-301/labs/D4_1_conditions.ipynb): اليوم 4، الجلسة 1، 40 دقيقة
+- [المختبر 4.2: فحوصات الانحراف وتدهور الفئات](https://sdaiaacademy.github.io/lds-aig-301/labs/D4_2_monitoring.ipynb): اليوم 4، الجلسة 2، 35 دقيقة
+- [المختبر 4.3: مسودة بطاقة النموذج وبيان الموقف من الإنصاف](https://sdaiaacademy.github.io/lds-aig-301/labs/D4_3_model_card.ipynb): اليوم 4، الجلسة 3، 40 دقيقة
+- [المختبر 4.4: إعادة التشغيل بمعلَّمة يختارها المقيّم](https://sdaiaacademy.github.io/lds-aig-301/labs/D4_4_rerun.ipynb): اليوم 4، الجلسة 4، 35 دقيقة
+
+## ملفات السياق
+
+- [context/course.md](https://sdaiaacademy.github.io/lds-aig-301/context/course.md): المقرر كاملًا، لمساعد يقبل ملفًا مرفقًا، نحو 23,245 من الوحدات النصية
+- [context/day1.md](https://sdaiaacademy.github.io/lds-aig-301/context/day1.md): اليوم 1، نحو 6,501 من الوحدات النصية
+- [context/day2.md](https://sdaiaacademy.github.io/lds-aig-301/context/day2.md): اليوم 2، نحو 5,224 من الوحدات النصية
+- [context/day3.md](https://sdaiaacademy.github.io/lds-aig-301/context/day3.md): اليوم 3، نحو 4,823 من الوحدات النصية
+- [context/day4.md](https://sdaiaacademy.github.io/lds-aig-301/context/day4.md): اليوم 4، نحو 4,692 من الوحدات النصية
+- [context/capstone.md](https://sdaiaacademy.github.io/lds-aig-301/context/capstone.md): المشروع الختامي، نحو 1,270 من الوحدات النصية
