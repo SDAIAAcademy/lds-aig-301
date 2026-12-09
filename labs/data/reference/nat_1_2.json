@@ -1,0 +1,14 @@
+[
+ {
+  "nationality": "سعودي",
+  "wrongful_decline": 0.23231742380678555,
+  "salary_transfer": 0.6306620209059234,
+  "n_good": 3478
+ },
+ {
+  "nationality": "غير سعودي",
+  "wrongful_decline": 0.3471074380165289,
+  "salary_transfer": 0.24955752212389382,
+  "n_good": 1331
+ }
+]

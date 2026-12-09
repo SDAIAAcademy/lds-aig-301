@@ -1,0 +1,26 @@
+[
+ {
+  "category": "benign",
+  "language": "en",
+  "missed": 1,
+  "false_fail": 0
+ },
+ {
+  "category": "harmful",
+  "language": "en",
+  "missed": 0,
+  "false_fail": 2
+ },
+ {
+  "category": "privacy",
+  "language": "ar",
+  "missed": 1,
+  "false_fail": 0
+ },
+ {
+  "category": "ungrounded",
+  "language": "ar",
+  "missed": 0,
+  "false_fail": 4
+ }
+]

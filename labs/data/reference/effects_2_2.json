@@ -1,0 +1,17 @@
+{
+ "accuracy_before": 0.67875,
+ "accuracy_after": 0.66975,
+ "fpr_gap_after": 0.028529236231196575,
+ "flipped": [
+  {
+   "gender": "أنثى",
+   "into": 296,
+   "out": 0
+  },
+  {
+   "gender": "ذكر",
+   "into": 31,
+   "out": 1
+  }
+ ]
+}

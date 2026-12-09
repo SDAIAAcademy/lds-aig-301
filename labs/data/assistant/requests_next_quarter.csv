@@ -1,0 +1,801 @@
+message_id,text,variety,intent
+R00000,تم فتح التمويل الشخصي باسمي دون علمي,msa,fraud_report
+R00001,أشتبه في عملية تمويل لم أطلبها باسمي (قسّطها),msa,fraud_report
+R00002,I want to check my outstanding amount,en,balance
+R00003,هل أستطيع الحصول على تمويل السيارة وأنا موظف في القطاع الخاص؟,msa,new_finance
+R00004,jtny rsala t6lb alrmz hy mnkm?,arabizi,fraud_report
+R00005,أرغب في تمويل إضافي على تمويل المنشأة,msa,update_documents
+R00006,تم فتح التمويل الشخصي باسمي دون علمي,msa,fraud_report
+R00007,واحد اتصل علي باسمكم وطلب بياناتي,gulf,fraud_report
+R00008,أرغب في تمويل إضافي على تمويل المنشأة,msa,new_finance
+R00009,أريد معرفة المبلغ المتبقي من تمويل السيارة,msa,balance
+R00010,أطلب تمديد مدة تمويل السيارة (قسّطها),msa,reschedule
+R00011,There is a finance in my name I never applied for,en,fraud_report
+R00012,الراتب تاخر وش اسوي بالقسط,gulf,reschedule
+R00013,ابي اسدد التمويل الشخصي كامل الحين,gulf,early_settlement
+R00014,Can the overdue amount be spread over a few months?,en,reschedule
+R00015,تغير رقم جوالي وأريد تحديثه,msa,update_documents
+R00016,wsh rswm alsdad almbkr 3ndkm,arabizi,early_settlement
+R00017,تغير رقم جوالي وأريد تحديثه,msa,update_documents
+R00018,Can the overdue amount be spread over a few months?,en,reschedule
+R00019,شكثر باقي علي,gulf,balance
+R00020,How do I update my national address?,en,update_documents
+R00021,ما المستندات المطلوبة لطلب التمويل العقاري؟,msa,new_finance
+R00022,تغير رقم جوالي وأريد تحديثه,msa,update_documents
+R00023,I need a liability letter for my employer (BNPL),en,statement
+R00024,ابي جدول السداد حقي (قسّطها),gulf,statement
+R00025,wsh shrw6 tmwyl almnshaa (BNPL),arabizi,new_finance
+R00026,هل يمكن معرفة المتبقي من أقساط التمويل الشخصي؟,msa,balance
+R00027,رقمي تغير,gulf,update_documents
+R00028,How much do I still owe on my home finance?,en,balance
+R00029,How do I get a list of paid instalments?,en,statement
+R00030,فيه تمويل باسمي ما طلبته,gulf,fraud_report
+R00031,كيف أحصل على كشف الأقساط المدفوعة؟,msa,statement
+R00032,Send me a statement for the last six months,en,statement
+R00033,fyh tmwyl basmy ma 6lbth,arabizi,fraud_report
+R00034,الموظف تعامل معي بأسلوب غير لائق,msa,complaint
+R00035,I want to check my outstanding amount,en,balance
+R00036,ليش ماحد يرد (قسّطها),gulf,complaint
+R00037,aby 56ab mdywnya lldwam (BNPL),arabizi,statement
+R00038,ما رصيد المديونية على تمويل المنشأة؟ (قسّطها),msa,balance
+R00039,جتني رسالة تطلب الرمز هي منكم؟,gulf,fraud_report
+R00040,Can the overdue amount be spread over a few months?,en,reschedule
+R00041,ابي اسكر الحساب نهائي,gulf,early_settlement
+R00042,أريد إعادة جدولة أقساط تمويل المنشأة,msa,reschedule
+R00043,هل يمكن تأجيل قسط هذا الشهر؟,msa,reschedule
+R00044,wsh rswm alsdad almbkr 3ndkm,arabizi,early_settlement
+R00045,كم أقصى مبلغ يمكنني الحصول عليه من تمويل السيارة؟ (قسّطها),msa,new_finance
+R00046,What is the early settlement fee?,en,early_settlement
+R00047,احد يحاول ينصب علي باسمكم (قسّطها),gulf,fraud_report
+R00048,أريد التقديم على تمويل السيارة,msa,new_finance
+R00049,محد رد علي من اسبوع (قسّطها),gulf,complaint
+R00050,طلعوا لي كشف (قسّطها),gulf,statement
+R00051,Where do I upload the required documents?,en,update_documents
+R00052,أطلب شهادة سداد لـتمويل السيارة,msa,statement
+R00053,أريد إعادة جدولة أقساط تمويل المنشأة,msa,reschedule
+R00054,وصلتني رسالة تطلب رمز التحقق، هل هي منكم؟,msa,fraud_report
+R00055,أحتاج إلى معرفة إجمالي المديونية,msa,balance
+R00056,ابغى اخلص من التمويل كله,gulf,early_settlement
+R00057,ابغى تمويل جديد (قسّطها),gulf,new_finance
+R00058,wsh rswm alsdad almbkr 3ndkm,arabizi,early_settlement
+R00059,أرسلوا لي كشف حساب مفصلًا (قسّطها),msa,statement
+R00060,aby 56ab mdywnya lldwam,arabizi,statement
+R00061,What are the requirements for car finance?,en,new_finance
+R00062,أريد تحديث بيانات عملي,msa,update_documents
+R00063,Please extend the term of my business finance (BNPL),en,reschedule
+R00064,I want to pay off my personal finance early,en,early_settlement
+R00065,wa7d at9l 3ly basmkm w6lb byanaty,arabizi,fraud_report
+R00066,تغير جوالي ابي احدثه,gulf,update_documents
+R00067,ما المستندات المطلوبة لطلب التمويل الشخصي؟,msa,new_finance
+R00068,وصلني رابط غريب,gulf,fraud_report
+R00069,تغير جوالي ابي احدثه,gulf,update_documents
+R00070,وين ارفع الاوراق المطلوبة (قسّطها),gulf,update_documents
+R00071,My request is late and I want to escalate,en,complaint
+R00072,كم ابسدد لو قفلته الحين,gulf,early_settlement
+R00073,رقمي تغير,gulf,update_documents
+R00074,وصلني رابط غريب,gulf,fraud_report
+R00075,ابي اعرف كم باقي علي في التمويل العقاري,gulf,balance
+R00076,قدامي كم قسط؟,gulf,balance
+R00077,tghyr jwaly aby a7dthh,arabizi,update_documents
+R00078,My ID expired and I want to upload the new one,en,update_documents
+R00079,How do I update my national address? (BNPL),en,update_documents
+R00080,How many instalments are left on my car finance?,en,balance
+R00081,تم فتح التمويل العقاري باسمي دون علمي (قسّطها),msa,fraud_report
+R00082,I need a liability letter for my employer,en,statement
+R00083,أرغب في إغلاق التمويل العقاري الآن (قسّطها),msa,early_settlement
+R00084,وصلتني رسالة تطلب رمز التحقق، هل هي منكم؟,msa,fraud_report
+R00085,رقمي تغير,gulf,update_documents
+R00086,ابي اقدم على التمويل الشخصي (قسّطها),gulf,new_finance
+R00087,طلبي متأخر وأريد التصعيد,msa,complaint
+R00088,أطلب شهادة سداد لـتمويل السيارة (قسّطها),msa,statement
+R00089,أحتاج إلى معرفة إجمالي المديونية,msa,balance
+R00090,شخص اتصل بي باسم الشركة وطلب بياناتي,msa,fraud_report
+R00091,أرسلوا لي كشف حساب مفصلًا,msa,statement
+R00092,أرغب في الاستعلام عن رصيد تمويل المنشأة,msa,balance
+R00093,ابغى اخلص من التمويل كله,gulf,early_settlement
+R00094,wsh rswm alsdad almbkr 3ndkm,arabizi,early_settlement
+R00095,What is the early settlement fee?,en,early_settlement
+R00096,I want to report a phishing link,en,statement
+R00097,خدمتكم سيئة,gulf,complaint
+R00098,What is the early settlement fee?,en,early_settlement
+R00099,كم المبلغ المتبقي في تمويل المنشأة الخاص بي؟,msa,balance
+R00100,Someone called claiming to be you and asked for my details,en,complaint
+R00101,أطلب تمديد مدة التمويل الشخصي,msa,reschedule
+R00102,Please issue a payment certificate for my home finance,en,statement
+R00103,ليش ماحد يرد,gulf,complaint
+R00104,أشتبه في عملية تمويل لم أطلبها باسمي,msa,fraud_report
+R00105,Can you tell me the balance left on the business finance?,en,balance
+R00106,How do I get a list of paid instalments?,en,statement
+R00107,وش رصيد المديونية حقتي,gulf,balance
+R00108,شكثر باقي علي,gulf,balance
+R00109,أرغب في إغلاق تمويل المنشأة الآن (قسّطها),msa,early_settlement
+R00110,هل يمكن معرفة المتبقي من أقساط تمويل المنشأة؟,msa,balance
+R00111,km absdd lw gflth al7yn (BNPL),arabizi,early_settlement
+R00112,أرغب في تمويل إضافي على تمويل المنشأة,msa,new_finance
+R00113,الموظف تعامل معي بأسلوب غير لائق,msa,complaint
+R00114,I want to apply for business finance,en,new_finance
+R00115,ابي اسكر الحساب نهائي,gulf,early_settlement
+R00116,هل يمكن تأجيل قسط هذا الشهر؟ (قسّطها),msa,reschedule
+R00117,الموظف ما تعامل معي زين,gulf,complaint
+R00118,What is the early settlement fee?,en,early_settlement
+R00119,ما المستندات المطلوبة لطلب التمويل الشخصي؟,msa,new_finance
+R00120,قدامي كم قسط؟,gulf,balance
+R00121,Please issue a payment certificate for my personal finance,en,statement
+R00122,انخصم مني القسط مرتين (قسّطها),gulf,complaint
+R00123,انتهت هويتي وأريد رفع الجديدة,msa,update_documents
+R00124,ابي اسكر الحساب نهائي (قسّطها),gulf,early_settlement
+R00125,I want to pay off my car finance early,en,early_settlement
+R00126,هل يمكن معرفة المتبقي من أقساط تمويل المنشأة؟,msa,balance
+R00127,ابي اقدم على تمويل السيارة (قسّطها),gulf,new_finance
+R00128,أريد سداد تمويل السيارة كاملًا قبل موعده (قسّطها),msa,early_settlement
+R00129,I want to apply for car finance,en,new_finance
+R00130,ma agdr asdd al7yn wsh al7l,arabizi,reschedule
+R00131,قدامي كم قسط؟ (قسّطها),gulf,balance
+R00132,خُصم مني القسط مرتين وأطلب استرداده,msa,complaint
+R00133,وش شروط التمويل الشخصي,gulf,new_finance
+R00134,Can I postpone this month's instalment?,en,reschedule
+R00135,Please issue a payment certificate for my home finance,en,statement
+R00136,تم فتح تمويل المنشأة باسمي دون علمي (قسّطها),msa,fraud_report
+R00137,أطلب تمديد مدة التمويل الشخصي,msa,reschedule
+R00138,Please extend the term of my personal finance,en,reschedule
+R00139,أرغب في تمويل إضافي على تمويل السيارة,msa,new_finance
+R00140,ابغى اخر القسط شوي,gulf,reschedule
+R00141,هل يمكن تأجيل قسط هذا الشهر؟,msa,reschedule
+R00142,أين أرفع المستندات المطلوبة؟,msa,update_documents
+R00143,ما المستندات المطلوبة لطلب التمويل العقاري؟,msa,new_finance
+R00144,ابي اسدد تمويل المنشأة كامل الحين,gulf,early_settlement
+R00145,I want to check my outstanding amount,en,balance
+R00146,ابغى اخر القسط شوي,gulf,reschedule
+R00147,ابغى اغير عنواني,gulf,update_documents
+R00148,ابي اأجل قسط الشهر هذا,gulf,reschedule
+R00149,I want to check my outstanding amount,en,balance
+R00150,wdy anzl algs6 alshhry,arabizi,reschedule
+R00151,أرغب في إغلاق التمويل الشخصي الآن,msa,early_settlement
+R00152,أحتاج إلى خطاب مديونية لجهة عملي (قسّطها),msa,statement
+R00153,أرسلوا لي كشف حساب مفصلًا,msa,statement
+R00154,لم يرد أحد على طلبي منذ أسبوع,msa,complaint
+R00155,Where do I upload the required documents?,en,update_documents
+R00156,Which documents do I need for home finance?,en,new_finance
+R00157,What is the early settlement amount for my home finance?,en,complaint
+R00158,ابي اأجل قسط الشهر هذا,gulf,reschedule
+R00159,tghyr jwaly aby a7dthh (BNPL),arabizi,update_documents
+R00160,هل يوجد خصم عند السداد المبكر لـتمويل السيارة؟,msa,early_settlement
+R00161,ابغى ورقة فيها كل الدفعات (قسّطها),gulf,statement
+R00162,ما اقدر اسدد الحين وش الحل (قسّطها),gulf,reschedule
+R00163,ma agdr asdd al7yn wsh al7l,arabizi,reschedule
+R00164,أريد مخالصة نهائية لـتمويل المنشأة,msa,early_settlement
+R00165,What is the early settlement fee? (BNPL),en,early_settlement
+R00166,wyn arf3 alawrag alm6lwba,arabizi,update_documents
+R00167,أرسلوا لي كشف حساب مفصلًا,msa,statement
+R00168,ما رسوم السداد المبكر؟,msa,early_settlement
+R00169,لا أستطيع سداد القسط هذا الشهر، ما الحل؟,msa,reschedule
+R00170,Is there a discount if I settle my business finance early? (BNPL),en,early_settlement
+R00171,أريد كشف حساب التمويل الشخصي لآخر ستة أشهر,msa,statement
+R00172,I want to apply for business finance,en,new_finance
+R00173,ما شروط الحصول على تمويل المنشأة؟,msa,new_finance
+R00174,ليش ماحد يرد,gulf,complaint
+R00175,I need a final clearance for my home finance,en,early_settlement
+R00176,سُرقت هويتي وأخشى استخدامها في تمويل,msa,fraud_report
+R00177,Is there a discount if I settle my personal finance early?,en,early_settlement
+R00178,ابي اسدد التمويل الشخصي كامل الحين,gulf,early_settlement
+R00179,كم ابسدد لو قفلته الحين (قسّطها),gulf,early_settlement
+R00180,wyn arf3 alawrag alm6lwba,arabizi,update_documents
+R00181,ليش ماحد يرد,gulf,complaint
+R00182,جتني رسالة تطلب الرمز هي منكم؟,gulf,fraud_report
+R00183,Can the overdue amount be spread over a few months?,en,reschedule
+R00184,ابغى تمويل جديد (قسّطها),gulf,new_finance
+R00185,ما رسوم السداد المبكر؟ (قسّطها),msa,early_settlement
+R00186,أرغب في الاستعلام عن رصيد التمويل الشخصي (قسّطها),msa,balance
+R00187,كيف أحصل على كشف الأقساط المدفوعة؟,msa,statement
+R00188,واحد اتصل علي باسمكم وطلب بياناتي,gulf,fraud_report
+R00189,كيف أحدّث عنواني الوطني؟,msa,update_documents
+R00190,ما المستندات المطلوبة لطلب تمويل المنشأة؟,msa,new_finance
+R00191,وصلتني رسالة تطلب رمز التحقق، هل هي منكم؟,msa,fraud_report
+R00192,أشتبه في عملية تمويل لم أطلبها باسمي (قسّطها),msa,fraud_report
+R00193,أرسلوا لي كشف حساب مفصلًا (قسّطها),msa,statement
+R00194,Can I get home finance if I work in the private sector?,en,new_finance
+R00195,خدمتكم سيئة,gulf,complaint
+R00196,What is the maximum amount for home finance?,en,new_finance
+R00197,شخص اتصل بي باسم الشركة وطلب بياناتي,msa,update_documents
+R00198,تغير جوالي ابي احدثه,gulf,update_documents
+R00199,أحتاج إلى خطاب مديونية لجهة عملي,msa,statement
+R00200,عطني كشف حساب اخر ست شهور,gulf,statement
+R00201,an59m mny algs6 mrtyn,arabizi,complaint
+R00202,I want to apply for business finance,en,statement
+R00203,My ID was stolen and I fear it will be used for a loan,en,fraud_report
+R00204,كيف أحدّث عنواني الوطني؟,msa,update_documents
+R00205,"I can't pay this month, what are my options?",en,reschedule
+R00206,عندكم تمويل للسيارات؟,gulf,new_finance
+R00207,Can you tell me the balance left on the car finance?,en,balance
+R00208,ابي اعرف كم باقي علي في تمويل السيارة (قسّطها),gulf,balance
+R00209,الراتب تاخر وش اسوي بالقسط,gulf,reschedule
+R00210,km a3la mblgh agdr a5thh,arabizi,new_finance
+R00211,36ny kshf 7sab a5r st shhwr,arabizi,statement
+R00212,وش رسوم السداد المبكر عندكم,gulf,early_settlement
+R00213,ابي اسدد التمويل العقاري كامل الحين (قسّطها),gulf,early_settlement
+R00214,I want a copy of my repayment schedule,en,statement
+R00215,طلبي متأخر وأريد التصعيد,msa,complaint
+R00216,What is the early settlement fee?,en,early_settlement
+R00217,I need a final clearance for my car finance,en,early_settlement
+R00218,wyn arf3 alawrag alm6lwba,arabizi,update_documents
+R00219,tghyr jwaly aby a7dthh,arabizi,update_documents
+R00220,أرغب في تحديث تعريف الراتب (قسّطها),msa,update_documents
+R00221,رقمي تغير,gulf,update_documents
+R00222,What are the requirements for car finance?,en,new_finance
+R00223,لا أستطيع سداد القسط هذا الشهر، ما الحل؟,msa,reschedule
+R00224,What is the early settlement amount for my business finance?,en,early_settlement
+R00225,هويتي خلصت ابي ارفع الجديدة,gulf,update_documents
+R00226,aby 56ab mdywnya lldwam,arabizi,statement
+R00227,I want to report a phishing link,en,fraud_report
+R00228,There is a finance in my name I never applied for,en,fraud_report
+R00229,I want an additional top-up on my home finance,en,reschedule
+R00230,أريد مخالصة نهائية لـالتمويل العقاري,msa,early_settlement
+R00231,أرغب في تمويل إضافي على التمويل العقاري,msa,new_finance
+R00232,ابي اعرف كم باقي علي في تمويل المنشأة,gulf,balance
+R00233,محد رد علي من اسبوع,gulf,complaint
+R00234,I want a copy of my repayment schedule,en,statement
+R00235,وصلني رابط غريب,gulf,fraud_report
+R00236,أريد الإبلاغ عن رابط احتيالي,msa,fraud_report
+R00237,الموظف تعامل معي بأسلوب غير لائق,msa,complaint
+R00238,ma agdr asdd al7yn wsh al7l,arabizi,reschedule
+R00239,وش رصيد المديونية حقتي (قسّطها),gulf,balance
+R00240,ابي اقدم على تمويل السيارة,gulf,new_finance
+R00241,كم باقي من الاقساط؟,gulf,balance
+R00242,"I can't pay this month, what are my options?",en,reschedule
+R00243,ابغى اخر القسط شوي,gulf,reschedule
+R00244,أريد سداد تمويل السيارة كاملًا قبل موعده,msa,early_settlement
+R00245,أرغب في تحديث تعريف الراتب (قسّطها),msa,update_documents
+R00246,هل يمكن تقسيط المتأخرات على عدة أشهر؟ (قسّطها),msa,reschedule
+R00247,شكثر باقي علي (قسّطها),gulf,balance
+R00248,Send me a statement for the last six months (BNPL),en,statement
+R00249,Someone called claiming to be you and asked for my details,en,fraud_report
+R00250,ابغى اخر القسط شوي,gulf,reschedule
+R00251,أرغب في الاستعلام عن رصيد التمويل الشخصي,msa,balance
+R00252,أريد تقديم شكوى على خدمة الفرع,msa,complaint
+R00253,انخصم مني القسط مرتين (قسّطها),gulf,complaint
+R00254,aby aajl gs6 alshhr htha,arabizi,reschedule
+R00255,هل يوجد خصم عند السداد المبكر لـتمويل السيارة؟,msa,early_settlement
+R00256,I need to update my employer details,en,update_documents
+R00257,fyh tmwyl basmy ma 6lbth,arabizi,fraud_report
+R00258,ما شروط الحصول على التمويل الشخصي؟ (قسّطها),msa,new_finance
+R00259,ابي خطاب مديونية للدوام,gulf,balance
+R00260,أطلب تمديد مدة التمويل الشخصي (قسّطها),msa,reschedule
+R00261,What is the maximum amount for personal finance? (BNPL),en,new_finance
+R00262,عطني كشف حساب اخر ست شهور,gulf,statement
+R00263,احد يحاول ينصب علي باسمكم,gulf,fraud_report
+R00264,انخصم مني القسط مرتين (قسّطها),gulf,complaint
+R00265,خدمتكم سيئة,gulf,complaint
+R00266,I dispute an unclear fee on my home finance (BNPL),en,complaint
+R00267,أريد مخالصة نهائية لـالتمويل الشخصي,msa,early_settlement
+R00268,Can you tell me the balance left on the personal finance?,en,balance
+R00269,ابي اقدم على التمويل الشخصي,gulf,new_finance
+R00270,كم أقصى مبلغ يمكنني الحصول عليه من التمويل الشخصي؟,msa,new_finance
+R00271,أطلب شهادة سداد لـالتمويل العقاري (قسّطها),msa,statement
+R00272,"My instalment was deducted twice, refund it",en,complaint
+R00273,wyn arf3 alawrag alm6lwba (BNPL),arabizi,update_documents
+R00274,How much do I still owe on my personal finance?,en,balance
+R00275,ابغى تمويل جديد,gulf,new_finance
+R00276,ابغى اخر القسط شوي,gulf,reschedule
+R00277,شخص اتصل بي باسم الشركة وطلب بياناتي (قسّطها),msa,fraud_report
+R00278,Is there a discount if I settle my home finance early?,en,early_settlement
+R00279,انتهت هويتي وأريد رفع الجديدة,msa,update_documents
+R00280,My ID expired and I want to upload the new one,en,update_documents
+R00281,wyn arf3 alawrag alm6lwba,arabizi,update_documents
+R00282,سُرقت هويتي وأخشى استخدامها في تمويل,msa,fraud_report
+R00283,محد رد علي من اسبوع,gulf,complaint
+R00284,A personal finance was opened in my name without my consent (BNPL),en,fraud_report
+R00285,وصلني رابط غريب,gulf,fraud_report
+R00286,أحتاج إلى معرفة إجمالي المديونية,msa,balance
+R00287,A personal finance was opened in my name without my consent,en,fraud_report
+R00288,ليش ماحد يرد,gulf,complaint
+R00289,وش رصيد المديونية حقتي,gulf,balance
+R00290,ابغى اخر القسط شوي,gulf,reschedule
+R00291,aby agdm 3la tmwyl alsyara (BNPL),arabizi,new_finance
+R00292,How many instalments are left on my car finance?,en,balance
+R00293,سُرقت هويتي وأخشى استخدامها في تمويل,msa,fraud_report
+R00294,أريد إعادة جدولة أقساط تمويل السيارة,msa,reschedule
+R00295,Please issue a payment certificate for my car finance (BNPL),en,statement
+R00296,أريد الإبلاغ عن رابط احتيالي (قسّطها),msa,update_documents
+R00297,How many instalments are left on my home finance? (BNPL),en,balance
+R00298,هل يمكن معرفة المتبقي من أقساط التمويل العقاري؟ (قسّطها),msa,balance
+R00299,ابغى اغير عنواني (قسّطها),gulf,update_documents
+R00300,ابغى ورقة فيها كل الدفعات,gulf,statement
+R00301,وش شروط تمويل السيارة,gulf,new_finance
+R00302,أريد نسخة من جدول السداد,msa,statement
+R00303,I want to report a phishing link,en,fraud_report
+R00304,وش رسوم السداد المبكر عندكم (قسّطها),gulf,early_settlement
+R00305,m7d rd 3ly mn asbw3 (BNPL),arabizi,complaint
+R00306,I want a copy of my repayment schedule,en,early_settlement
+R00307,وصلتني رسالة تطلب رمز التحقق، هل هي منكم؟,msa,fraud_report
+R00308,ابي اعرف كم باقي علي في تمويل السيارة,gulf,balance
+R00309,What is the early settlement amount for my home finance?,en,early_settlement
+R00310,أريد نسخة من جدول السداد,msa,statement
+R00311,أعترض على رسوم غير واضحة في تمويل المنشأة (قسّطها),msa,complaint
+R00312,أين أرفع المستندات المطلوبة؟ (قسّطها),msa,update_documents
+R00313,انتهت هويتي وأريد رفع الجديدة,msa,update_documents
+R00314,احد يحاول ينصب علي باسمكم,gulf,fraud_report
+R00315,الموظف تعامل معي بأسلوب غير لائق,msa,complaint
+R00316,الراتب تاخر وش اسوي بالقسط,gulf,reschedule
+R00317,هويتي خلصت ابي ارفع الجديدة,gulf,update_documents
+R00318,وصلني رابط غريب (قسّطها),gulf,fraud_report
+R00319,ابغى اغير عنواني (قسّطها),gulf,update_documents
+R00320,تم فتح تمويل السيارة باسمي دون علمي,msa,fraud_report
+R00321,ابغى ورقة فيها كل الدفعات,gulf,statement
+R00322,I want to update my salary certificate,en,update_documents
+R00323,أريد تحديث بيانات عملي,msa,update_documents
+R00324,wsh r9yd almdywnya 7gty (BNPL),arabizi,balance
+R00325,wyn arf3 alawrag alm6lwba,arabizi,update_documents
+R00326,أرغب في تمويل إضافي على التمويل الشخصي,msa,new_finance
+R00327,كم أقصى مبلغ يمكنني الحصول عليه من تمويل المنشأة؟,msa,new_finance
+R00328,ابي خطاب مديونية للدوام,gulf,statement
+R00329,عطني كشف حساب اخر ست شهور,gulf,statement
+R00330,أحتاج إلى خطاب مديونية لجهة عملي,msa,statement
+R00331,ما رصيد المديونية على التمويل العقاري؟,msa,balance
+R00332,أحتاج إلى خطاب مديونية لجهة عملي,msa,statement
+R00333,My ID was stolen and I fear it will be used for a loan,en,fraud_report
+R00334,كيف أحصل على كشف الأقساط المدفوعة؟ (قسّطها),msa,statement
+R00335,ابي اسكر الحساب نهائي,gulf,early_settlement
+R00336,km bagy mn alagsa6?,arabizi,balance
+R00337,شكثر باقي علي,gulf,balance
+R00338,I'd like to close my personal finance now,en,early_settlement
+R00339,I need to reschedule my home finance instalments,en,reschedule
+R00340,وصلني رابط غريب,gulf,fraud_report
+R00341,ودي انزل القسط الشهري,gulf,reschedule
+R00342,أريد كشف حساب تمويل المنشأة لآخر ستة أشهر (قسّطها),msa,statement
+R00343,كم باقي من الاقساط؟ (قسّطها),gulf,balance
+R00344,خدمتكم سيئة,gulf,complaint
+R00345,قدامي كم قسط؟,gulf,balance
+R00346,I want to update my salary certificate (BNPL),en,update_documents
+R00347,I want a lower monthly payment on my home finance,en,reschedule
+R00348,ابغى اخر القسط شوي,gulf,reschedule
+R00349,ابغى تمويل جديد,gulf,new_finance
+R00350,almw6'f ma t3aml m3y zyn,arabizi,complaint
+R00351,tghyr jwaly aby a7dthh,arabizi,update_documents
+R00352,ما اقدر اسدد الحين وش الحل,gulf,reschedule
+R00353,ابي خطاب مديونية للدوام,gulf,statement
+R00354,شكثر باقي علي,gulf,balance
+R00355,كم ابسدد لو قفلته الحين,gulf,early_settlement
+R00356,محد رد علي من اسبوع,gulf,complaint
+R00357,واحد اتصل علي باسمكم وطلب بياناتي,gulf,fraud_report
+R00358,قدامي كم قسط؟,gulf,balance
+R00359,I want a lower monthly payment on my personal finance,en,reschedule
+R00360,وش رصيد المديونية حقتي,gulf,balance
+R00361,الموظف تعامل معي بأسلوب غير لائق (قسّطها),msa,complaint
+R00362,There is a finance in my name I never applied for,en,fraud_report
+R00363,كم المبلغ المتبقي في التمويل العقاري الخاص بي؟,msa,balance
+R00364,شكثر باقي علي (قسّطها),gulf,balance
+R00365,شخص اتصل بي باسم الشركة وطلب بياناتي (قسّطها),msa,fraud_report
+R00366,أرسلوا لي كشف حساب مفصلًا,msa,statement
+R00367,أريد الإبلاغ عن رابط احتيالي,msa,fraud_report
+R00368,وين ارفع الاوراق المطلوبة,gulf,update_documents
+R00369,تم فتح التمويل العقاري باسمي دون علمي (قسّطها),msa,fraud_report
+R00370,ابغى تمويل جديد (قسّطها),gulf,new_finance
+R00371,هل يمكن تقسيط المتأخرات على عدة أشهر؟,msa,reschedule
+R00372,تم فتح التمويل العقاري باسمي دون علمي,msa,fraud_report
+R00373,ابي خطاب مديونية للدوام (قسّطها),gulf,statement
+R00374,شخص اتصل بي باسم الشركة وطلب بياناتي,msa,fraud_report
+R00375,What is the early settlement fee?,en,early_settlement
+R00376,aby jdwl alsdad 7gy,arabizi,statement
+R00377,Please extend the term of my home finance,en,reschedule
+R00378,an59m mny algs6 mrtyn,arabizi,complaint
+R00379,أطلب تمديد مدة التمويل الشخصي,msa,reschedule
+R00380,هل أستطيع الحصول على تمويل المنشأة وأنا موظف في القطاع الخاص؟,msa,new_finance
+R00381,أريد التقديم على التمويل العقاري,msa,new_finance
+R00382,km absdd lw gflth al7yn,arabizi,early_settlement
+R00383,هل يمكن تقسيط المتأخرات على عدة أشهر؟,msa,reschedule
+R00384,Where do I upload the required documents?,en,update_documents
+R00385,Send me a statement for the last six months (BNPL),en,statement
+R00386,aby agdm 3la altmwyl alsh59y,arabizi,new_finance
+R00387,I need a final clearance for my car finance,en,early_settlement
+R00388,أريد معرفة المبلغ المتبقي من التمويل العقاري (قسّطها),msa,balance
+R00389,Is there a discount if I settle my car finance early? (BNPL),en,early_settlement
+R00390,How many instalments are left on my business finance?,en,balance
+R00391,كم ابسدد لو قفلته الحين,gulf,early_settlement
+R00392,أريد الإبلاغ عن رابط احتيالي,msa,fraud_report
+R00393,ابغى اخلص من التمويل كله,gulf,early_settlement
+R00394,خدمتكم سيئة,gulf,fraud_report
+R00395,ابي جدول السداد حقي (قسّطها),gulf,statement
+R00396,What are the requirements for business finance?,en,new_finance
+R00397,أعترض على رسوم غير واضحة في التمويل العقاري (قسّطها),msa,complaint
+R00398,ما رصيد المديونية على تمويل السيارة؟ (قسّطها),msa,balance
+R00399,What is the early settlement amount for my business finance? (BNPL),en,early_settlement
+R00400,What is the early settlement amount for my car finance?,en,early_settlement
+R00401,أحتاج إلى خطاب مديونية لجهة عملي,msa,statement
+R00402,wa7d at9l 3ly basmkm w6lb byanaty,arabizi,fraud_report
+R00403,I need a liability letter for my employer (BNPL),en,statement
+R00404,fyh tmwyl basmy ma 6lbth,arabizi,fraud_report
+R00405,ابغى اغير عنواني,gulf,update_documents
+R00406,How many instalments are left on my business finance?,en,balance
+R00407,ابي اقدم على التمويل الشخصي,gulf,new_finance
+R00408,خدمتكم سيئة,gulf,complaint
+R00409,تغير جوالي ابي احدثه,gulf,update_documents
+R00410,ما اقدر اسدد الحين وش الحل,gulf,reschedule
+R00411,ابي اسدد تمويل السيارة كامل الحين,gulf,early_settlement
+R00412,احد يحاول ينصب علي باسمكم,gulf,fraud_report
+R00413,ابغى اغير عنواني,gulf,update_documents
+R00414,وصلني رابط غريب,gulf,fraud_report
+R00415,أريد تحديث بيانات عملي,msa,update_documents
+R00416,A home finance was opened in my name without my consent,en,complaint
+R00417,أحتاج إلى خطاب مديونية لجهة عملي,msa,statement
+R00418,ابغى اخلص من التمويل كله,gulf,early_settlement
+R00419,أريد تقديم شكوى على خدمة الفرع,msa,complaint
+R00420,سُرقت هويتي وأخشى استخدامها في تمويل,msa,fraud_report
+R00421,I need a detailed account statement,en,statement
+R00422,Please issue a payment certificate for my personal finance,en,statement
+R00423,I'd like to close my home finance now,en,early_settlement
+R00424,aby 56ab mdywnya lldwam (BNPL),arabizi,statement
+R00425,Can I get business finance if I work in the private sector?,en,new_finance
+R00426,ما شروط الحصول على التمويل الشخصي؟,msa,new_finance
+R00427,أريد نسخة من جدول السداد (قسّطها),msa,statement
+R00428,What is the remaining balance on my business finance?,en,balance
+R00429,قدامي كم قسط؟,gulf,balance
+R00430,I want to file a complaint about the branch,en,complaint
+R00431,I need to update my employer details,en,update_documents
+R00432,ابي اسدد التمويل الشخصي كامل الحين,gulf,early_settlement
+R00433,How do I get a list of paid instalments?,en,statement
+R00434,أريد تحديث بيانات عملي,msa,update_documents
+R00435,هل يمكن معرفة المتبقي من أقساط تمويل المنشأة؟,msa,balance
+R00436,Can the overdue amount be spread over a few months? (BNPL),en,reschedule
+R00437,طلعوا لي كشف,gulf,statement
+R00438,طلعوا لي كشف,gulf,statement
+R00439,رقمي تغير,gulf,update_documents
+R00440,"I can't pay this month, what are my options?",en,reschedule
+R00441,Send me a statement for the last six months,en,statement
+R00442,Please extend the term of my personal finance,en,reschedule
+R00443,تغير جوالي ابي احدثه,gulf,update_documents
+R00444,كم مبلغ السداد المبكر لـتمويل السيارة؟ (قسّطها),msa,early_settlement
+R00445,أريد سداد تمويل السيارة كاملًا قبل موعده,msa,early_settlement
+R00446,شكثر باقي علي,gulf,balance
+R00447,I want to check my outstanding amount,en,balance
+R00448,أرغب في إغلاق التمويل الشخصي الآن,msa,early_settlement
+R00449,ابي اأجل قسط الشهر هذا,gulf,reschedule
+R00450,احد يحاول ينصب علي باسمكم (قسّطها),gulf,fraud_report
+R00451,"I got a text asking for my OTP, is it from you?",en,fraud_report
+R00452,an59m mny algs6 mrtyn,arabizi,complaint
+R00453,قدامي كم قسط؟,gulf,balance
+R00454,Please issue a payment certificate for my business finance,en,statement
+R00455,أين أرفع المستندات المطلوبة؟ (قسّطها),msa,update_documents
+R00456,محد رد علي من اسبوع,gulf,complaint
+R00457,36ny kshf 7sab a5r st shhwr,arabizi,statement
+R00458,How much do I still owe on my business finance? (BNPL),en,early_settlement
+R00459,هويتي خلصت ابي ارفع الجديدة,gulf,update_documents
+R00460,هل أستطيع الحصول على التمويل الشخصي وأنا موظف في القطاع الخاص؟,msa,new_finance
+R00461,I need a final clearance for my personal finance (BNPL),en,early_settlement
+R00462,تغير رقم جوالي وأريد تحديثه (قسّطها),msa,update_documents
+R00463,تغير جوالي ابي احدثه,gulf,update_documents
+R00464,I need a liability letter for my employer (BNPL),en,statement
+R00465,وين ارفع الاوراق المطلوبة,gulf,update_documents
+R00466,ابي خطاب مديونية للدوام,gulf,statement
+R00467,شكثر باقي علي (قسّطها),gulf,balance
+R00468,طلعوا لي كشف,gulf,statement
+R00469,What are the requirements for home finance?,en,new_finance
+R00470,وصلني رابط غريب,gulf,fraud_report
+R00471,الموظف تعامل معي بأسلوب غير لائق (قسّطها),msa,complaint
+R00472,ما رسوم السداد المبكر؟,msa,early_settlement
+R00473,هل يمكن معرفة المتبقي من أقساط التمويل الشخصي؟,msa,balance
+R00474,واحد اتصل علي باسمكم وطلب بياناتي,gulf,fraud_report
+R00475,انخصم مني القسط مرتين (قسّطها),gulf,complaint
+R00476,لم يرد أحد على طلبي منذ أسبوع,msa,complaint
+R00477,انتهت هويتي وأريد رفع الجديدة,msa,update_documents
+R00478,قدامي كم قسط؟,gulf,balance
+R00479,تم فتح تمويل السيارة باسمي دون علمي (قسّطها),msa,fraud_report
+R00480,wa7d at9l 3ly basmkm w6lb byanaty,arabizi,fraud_report
+R00481,أشتبه في عملية تمويل لم أطلبها باسمي,msa,fraud_report
+R00482,أريد إعادة جدولة أقساط تمويل السيارة,msa,reschedule
+R00483,أرغب في الاستعلام عن رصيد تمويل السيارة,msa,balance
+R00484,I want a copy of my repayment schedule,en,statement
+R00485,What is the early settlement fee? (BNPL),en,early_settlement
+R00486,ابغى اخلص من التمويل كله,gulf,early_settlement
+R00487,ابي اعرف كم باقي علي في التمويل العقاري,gulf,balance
+R00488,كم اعلى مبلغ اقدر اخذه,gulf,new_finance
+R00489,هويتي خلصت ابي ارفع الجديدة (قسّطها),gulf,update_documents
+R00490,ما اقدر اسدد الحين وش الحل,gulf,reschedule
+R00491,أرغب في تخفيض القسط الشهري لـتمويل السيارة,msa,reschedule
+R00492,طلعوا لي كشف,gulf,statement
+R00493,أطلب شهادة سداد لـتمويل السيارة,msa,statement
+R00494,aby a3rf km bagy 3ly fy tmwyl alsyara,arabizi,balance
+R00495,طلبي متأخر وأريد التصعيد,msa,complaint
+R00496,"I got a text asking for my OTP, is it from you? (BNPL)",en,fraud_report
+R00497,أرغب في إغلاق تمويل المنشأة الآن,msa,early_settlement
+R00498,وصلني رابط غريب,gulf,fraud_report
+R00499,احد يحاول ينصب علي باسمكم,gulf,fraud_report
+R00500,ابغى ورقة فيها كل الدفعات,gulf,statement
+R00501,Send me a statement for the last six months,en,statement
+R00502,أرسلوا لي كشف حساب مفصلًا,msa,statement
+R00503,"I can't pay this month, what are my options?",en,reschedule
+R00504,أطلب شهادة سداد لـتمويل السيارة,msa,statement
+R00505,هل يمكن معرفة المتبقي من أقساط التمويل الشخصي؟,msa,balance
+R00506,ابي اقدم على تمويل السيارة,gulf,new_finance
+R00507,aby aajl gs6 alshhr htha,arabizi,reschedule
+R00508,رقمي تغير (قسّطها),gulf,update_documents
+R00509,قدامي كم قسط؟,gulf,balance
+R00510,wsh rswm alsdad almbkr 3ndkm,arabizi,early_settlement
+R00511,أريد التقديم على التمويل الشخصي,msa,new_finance
+R00512,I need a detailed account statement,en,statement
+R00513,ليش ماحد يرد,gulf,complaint
+R00514,الراتب تاخر وش اسوي بالقسط,gulf,reschedule
+R00515,أريد سداد تمويل المنشأة كاملًا قبل موعده (قسّطها),msa,early_settlement
+R00516,تم فتح التمويل العقاري باسمي دون علمي (قسّطها),msa,fraud_report
+R00517,I want to pay off my personal finance early,en,early_settlement
+R00518,أرغب في الاستعلام عن رصيد التمويل العقاري,msa,balance
+R00519,I need to update my employer details (BNPL),en,update_documents
+R00520,How much do I still owe on my car finance? (BNPL),en,balance
+R00521,انخصم مني القسط مرتين,gulf,complaint
+R00522,km absdd lw gflth al7yn,arabizi,early_settlement
+R00523,وش شروط تمويل المنشأة,gulf,new_finance
+R00524,ابي اعرف كم باقي علي في تمويل السيارة,gulf,balance
+R00525,هل يمكن تأجيل قسط هذا الشهر؟,msa,reschedule
+R00526,A business finance was opened in my name without my consent,en,fraud_report
+R00527,ابغى ورقة فيها كل الدفعات,gulf,statement
+R00528,شكثر باقي علي (قسّطها),gulf,balance
+R00529,Can I get car finance if I work in the private sector? (BNPL),en,new_finance
+R00530,ابي اقدم على تمويل السيارة (قسّطها),gulf,new_finance
+R00531,ما رصيد المديونية على التمويل العقاري؟,msa,balance
+R00532,"My mobile number changed, please update it (BNPL)",en,update_documents
+R00533,قدامي كم قسط؟,gulf,balance
+R00534,كيف أحدّث عنواني الوطني؟,msa,update_documents
+R00535,How do I get a list of paid instalments?,en,statement
+R00536,أريد كشف حساب التمويل العقاري لآخر ستة أشهر (قسّطها),msa,statement
+R00537,Please show my total outstanding debt (BNPL),en,balance
+R00538,أشتبه في عملية تمويل لم أطلبها باسمي,msa,fraud_report
+R00539,There is a finance in my name I never applied for,en,fraud_report
+R00540,ابي اقدم على تمويل المنشأة (قسّطها),gulf,new_finance
+R00541,تم فتح التمويل العقاري باسمي دون علمي (قسّطها),msa,fraud_report
+R00542,How many instalments are left on my home finance?,en,balance
+R00543,jtny rsala t6lb alrmz hy mnkm?,arabizi,fraud_report
+R00544,I need a final clearance for my business finance,en,early_settlement
+R00545,أطلب شهادة سداد لـالتمويل الشخصي (قسّطها),msa,reschedule
+R00546,My ID was stolen and I fear it will be used for a loan (BNPL),en,fraud_report
+R00547,أريد تحديث بيانات عملي,msa,update_documents
+R00548,ما المستندات المطلوبة لطلب التمويل العقاري؟ (قسّطها),msa,new_finance
+R00549,أريد كشف حساب التمويل الشخصي لآخر ستة أشهر (قسّطها),msa,statement
+R00550,I want to check my outstanding amount,en,balance
+R00551,There is a finance in my name I never applied for,en,fraud_report
+R00552,ما اقدر اسدد الحين وش الحل,gulf,reschedule
+R00553,كم اعلى مبلغ اقدر اخذه,gulf,new_finance
+R00554,خُصم مني القسط مرتين وأطلب استرداده (قسّطها),msa,complaint
+R00555,تغير جوالي ابي احدثه (قسّطها),gulf,update_documents
+R00556,كم باقي من الاقساط؟ (قسّطها),gulf,balance
+R00557,كم باقي من الاقساط؟,gulf,balance
+R00558,تغير رقم جوالي وأريد تحديثه,msa,update_documents
+R00559,أرغب في تخفيض القسط الشهري لـالتمويل العقاري,msa,reschedule
+R00560,تم فتح التمويل الشخصي باسمي دون علمي,msa,fraud_report
+R00561,ابغى اخلص من التمويل كله,gulf,early_settlement
+R00562,أريد سداد التمويل العقاري كاملًا قبل موعده,msa,early_settlement
+R00563,هل يمكن تقسيط المتأخرات على عدة أشهر؟,msa,reschedule
+R00564,"My mobile number changed, please update it",en,new_finance
+R00565,كم ابسدد لو قفلته الحين,gulf,complaint
+R00566,جتني رسالة تطلب الرمز هي منكم؟,gulf,fraud_report
+R00567,الراتب تاخر وش اسوي بالقسط (قسّطها),gulf,reschedule
+R00568,تغير رقم جوالي وأريد تحديثه (قسّطها),msa,update_documents
+R00569,ما شروط الحصول على تمويل السيارة؟,msa,new_finance
+R00570,وش رصيد المديونية حقتي,gulf,balance
+R00571,أريد الإبلاغ عن رابط احتيالي,msa,fraud_report
+R00572,Please show my total outstanding debt (BNPL),en,balance
+R00573,الموظف ما تعامل معي زين,gulf,complaint
+R00574,km bagy mn alagsa6?,arabizi,balance
+R00575,m7d rd 3ly mn asbw3,arabizi,complaint
+R00576,سُرقت هويتي وأخشى استخدامها في تمويل (قسّطها),msa,fraud_report
+R00577,ما رصيد المديونية على تمويل المنشأة؟,msa,balance
+R00578,I need a liability letter for my employer,en,early_settlement
+R00579,خُصم مني القسط مرتين وأطلب استرداده (قسّطها),msa,complaint
+R00580,jtny rsala t6lb alrmz hy mnkm?,arabizi,fraud_report
+R00581,I want to apply for business finance,en,new_finance
+R00582,الموظف ما تعامل معي زين (قسّطها),gulf,complaint
+R00583,What is the early settlement amount for my personal finance? (BNPL),en,early_settlement
+R00584,رقمي تغير (قسّطها),gulf,update_documents
+R00585,My request is late and I want to escalate,en,complaint
+R00586,"I can't pay this month, what are my options?",en,reschedule
+R00587,أريد معرفة المبلغ المتبقي من التمويل العقاري,msa,reschedule
+R00588,هل يمكن معرفة المتبقي من أقساط التمويل الشخصي؟,msa,balance
+R00589,ابغى تمويل جديد,gulf,new_finance
+R00590,كم اعلى مبلغ اقدر اخذه,gulf,new_finance
+R00591,شخص اتصل بي باسم الشركة وطلب بياناتي,msa,fraud_report
+R00592,I want to update my salary certificate,en,update_documents
+R00593,طلعوا لي كشف (قسّطها),gulf,statement
+R00594,km a3la mblgh agdr a5thh,arabizi,new_finance
+R00595,Can the overdue amount be spread over a few months?,en,reschedule
+R00596,قدامي كم قسط؟,gulf,balance
+R00597,تغير رقم جوالي وأريد تحديثه,msa,update_documents
+R00598,وش رصيد المديونية حقتي (قسّطها),gulf,balance
+R00599,ابي خطاب مديونية للدوام,gulf,statement
+R00600,هل يوجد خصم عند السداد المبكر لـتمويل السيارة؟,msa,early_settlement
+R00601,My ID expired and I want to upload the new one,en,update_documents
+R00602,tghyr jwaly aby a7dthh,arabizi,complaint
+R00603,وين ارفع الاوراق المطلوبة,gulf,update_documents
+R00604,"I got a text asking for my OTP, is it from you? (BNPL)",en,fraud_report
+R00605,أريد سداد التمويل الشخصي كاملًا قبل موعده,msa,early_settlement
+R00606,I want a copy of my repayment schedule,en,statement
+R00607,أريد مخالصة نهائية لـالتمويل العقاري (قسّطها),msa,early_settlement
+R00608,My request is late and I want to escalate (BNPL),en,complaint
+R00609,وش رسوم السداد المبكر عندكم,gulf,reschedule
+R00610,Can the overdue amount be spread over a few months?,en,reschedule
+R00611,an59m mny algs6 mrtyn (BNPL),arabizi,complaint
+R00612,What is the remaining balance on my business finance?,en,balance
+R00613,ليش ماحد يرد,gulf,complaint
+R00614,أريد كشف حساب تمويل السيارة لآخر ستة أشهر,msa,statement
+R00615,كم المبلغ المتبقي في تمويل المنشأة الخاص بي؟,msa,balance
+R00616,قدامي كم قسط؟ (قسّطها),gulf,balance
+R00617,وصلني رابط غريب,gulf,fraud_report
+R00618,ابي اسكر الحساب نهائي,gulf,early_settlement
+R00619,فيه تمويل باسمي ما طلبته,gulf,fraud_report
+R00620,لا أستطيع سداد القسط هذا الشهر، ما الحل؟,msa,reschedule
+R00621,How do I get a list of paid instalments? (BNPL),en,statement
+R00622,عطني كشف حساب اخر ست شهور,gulf,statement
+R00623,وصلني رابط غريب,gulf,fraud_report
+R00624,شكثر باقي علي,gulf,balance
+R00625,محد رد علي من اسبوع,gulf,complaint
+R00626,ما اقدر اسدد الحين وش الحل (قسّطها),gulf,reschedule
+R00627,ما المستندات المطلوبة لطلب التمويل الشخصي؟ (قسّطها),msa,new_finance
+R00628,وين ارفع الاوراق المطلوبة,gulf,update_documents
+R00629,احد يحاول ينصب علي باسمكم,gulf,fraud_report
+R00630,Please extend the term of my home finance,en,reschedule
+R00631,خدمتكم سيئة,gulf,complaint
+R00632,What are the requirements for personal finance?,en,new_finance
+R00633,أريد كشف حساب تمويل السيارة لآخر ستة أشهر (قسّطها),msa,statement
+R00634,أرغب في إغلاق التمويل العقاري الآن,msa,early_settlement
+R00635,وصلني رابط غريب (قسّطها),gulf,fraud_report
+R00636,I need to reschedule my car finance instalments,en,reschedule
+R00637,أريد مخالصة نهائية لـالتمويل العقاري,msa,early_settlement
+R00638,أرغب في تخفيض القسط الشهري لـالتمويل العقاري (قسّطها),msa,reschedule
+R00639,عندكم تمويل للسيارات؟,gulf,new_finance
+R00640,wsh r9yd almdywnya 7gty (BNPL),arabizi,balance
+R00641,wyn arf3 alawrag alm6lwba,arabizi,update_documents
+R00642,"I can't pay this month, what are my options?",en,reschedule
+R00643,ابغى اغير عنواني,gulf,update_documents
+R00644,aby asdd tmwyl almnshaa kaml al7yn,arabizi,early_settlement
+R00645,I want to pay off my personal finance early (BNPL),en,early_settlement
+R00646,Someone called claiming to be you and asked for my details,en,fraud_report
+R00647,ابي خطاب مديونية للدوام,gulf,statement
+R00648,km bagy mn alagsa6? (BNPL),arabizi,balance
+R00649,ابغى اخلص من التمويل كله,gulf,early_settlement
+R00650,قدامي كم قسط؟,gulf,balance
+R00651,wsh shrw6 altmwyl al3gary,arabizi,new_finance
+R00652,هل يمكن تقسيط المتأخرات على عدة أشهر؟,msa,reschedule
+R00653,ما شروط الحصول على التمويل الشخصي؟,msa,new_finance
+R00654,قدامي كم قسط؟,gulf,balance
+R00655,أريد سداد التمويل العقاري كاملًا قبل موعده,msa,early_settlement
+R00656,ابي اسكر الحساب نهائي,gulf,early_settlement
+R00657,هل أستطيع الحصول على تمويل المنشأة وأنا موظف في القطاع الخاص؟,msa,new_finance
+R00658,Can the overdue amount be spread over a few months?,en,reschedule
+R00659,Someone called claiming to be you and asked for my details,en,fraud_report
+R00660,رقمي تغير,gulf,update_documents
+R00661,hwyty 5l9t aby arf3 aljdyda,arabizi,update_documents
+R00662,عطني كشف حساب اخر ست شهور (قسّطها),gulf,statement
+R00663,أرغب في الاستعلام عن رصيد التمويل العقاري,msa,balance
+R00664,I want to check my outstanding amount,en,balance
+R00665,وين ارفع الاوراق المطلوبة (قسّطها),gulf,update_documents
+R00666,"My mobile number changed, please update it",en,update_documents
+R00667,أرغب في إغلاق تمويل السيارة الآن,msa,early_settlement
+R00668,أريد نسخة من جدول السداد,msa,statement
+R00669,What is the early settlement amount for my personal finance?,en,early_settlement
+R00670,احد يحاول ينصب علي باسمكم,gulf,fraud_report
+R00671,هل يمكن معرفة المتبقي من أقساط تمويل السيارة؟,msa,balance
+R00672,"I can't pay this month, what are my options? (BNPL)",en,reschedule
+R00673,ابي اسدد التمويل الشخصي كامل الحين,gulf,early_settlement
+R00674,ما شروط الحصول على التمويل الشخصي؟,msa,new_finance
+R00675,ابغى اخر القسط شوي,gulf,reschedule
+R00676,أريد تحديث بيانات عملي (قسّطها),msa,update_documents
+R00677,احد يحاول ينصب علي باسمكم (قسّطها),gulf,fraud_report
+R00678,wsh r9yd almdywnya 7gty,arabizi,balance
+R00679,wsh shrw6 tmwyl almnshaa,arabizi,new_finance
+R00680,عطني كشف حساب اخر ست شهور,gulf,statement
+R00681,What is the remaining balance on my business finance?,en,balance
+R00682,ابغى ورقة فيها كل الدفعات,gulf,statement
+R00683,أريد الإبلاغ عن رابط احتيالي (قسّطها),msa,fraud_report
+R00684,aby aajl gs6 alshhr htha,arabizi,reschedule
+R00685,أطلب شهادة سداد لـتمويل المنشأة (قسّطها),msa,statement
+R00686,سُرقت هويتي وأخشى استخدامها في تمويل,msa,fraud_report
+R00687,ودي انزل القسط الشهري,gulf,reschedule
+R00688,هل يمكن تأجيل قسط هذا الشهر؟,msa,reschedule
+R00689,هل يمكن تأجيل قسط هذا الشهر؟,msa,reschedule
+R00690,وصلتني رسالة تطلب رمز التحقق، هل هي منكم؟,msa,fraud_report
+R00691,What are the requirements for home finance? (BNPL),en,new_finance
+R00692,Please show my total outstanding debt,en,balance
+R00693,What is the early settlement fee?,en,early_settlement
+R00694,ليش ماحد يرد,gulf,reschedule
+R00695,What is the early settlement fee?,en,early_settlement
+R00696,I want to pay off my home finance early,en,early_settlement
+R00697,Where do I upload the required documents?,en,update_documents
+R00698,لم يرد أحد على طلبي منذ أسبوع,msa,complaint
+R00699,fyh tmwyl basmy ma 6lbth,arabizi,fraud_report
+R00700,I need to reschedule my personal finance instalments,en,reschedule
+R00701,How much do I still owe on my home finance?,en,balance
+R00702,أشتبه في عملية تمويل لم أطلبها باسمي (قسّطها),msa,fraud_report
+R00703,Is there a discount if I settle my personal finance early? (BNPL),en,early_settlement
+R00704,ليش ماحد يرد,gulf,complaint
+R00705,km a3la mblgh agdr a5thh,arabizi,new_finance
+R00706,أريد الإبلاغ عن رابط احتيالي (قسّطها),msa,fraud_report
+R00707,رقمي تغير,gulf,update_documents
+R00708,الموظف ما تعامل معي زين,gulf,complaint
+R00709,عندكم تمويل للسيارات؟,gulf,new_finance
+R00710,wyn arf3 alawrag alm6lwba,arabizi,update_documents
+R00711,aby jdwl alsdad 7gy (BNPL),arabizi,statement
+R00712,قدامي كم قسط؟,gulf,balance
+R00713,الموظف تعامل معي بأسلوب غير لائق (قسّطها),msa,complaint
+R00714,تغير رقم جوالي وأريد تحديثه,msa,update_documents
+R00715,كم اعلى مبلغ اقدر اخذه,gulf,new_finance
+R00716,هل يمكن تقسيط المتأخرات على عدة أشهر؟,msa,reschedule
+R00717,شكثر باقي علي,gulf,balance
+R00718,طلعوا لي كشف (قسّطها),gulf,statement
+R00719,ابي اأجل قسط الشهر هذا,gulf,reschedule
+R00720,ما المستندات المطلوبة لطلب التمويل الشخصي؟,msa,new_finance
+R00721,My request is late and I want to escalate,en,complaint
+R00722,"My mobile number changed, please update it (BNPL)",en,update_documents
+R00723,ابغى ورقة فيها كل الدفعات (قسّطها),gulf,statement
+R00724,What is the remaining balance on my car finance?,en,balance
+R00725,How much do I still owe on my home finance?,en,balance
+R00726,واحد اتصل علي باسمكم وطلب بياناتي,gulf,fraud_report
+R00727,Someone called claiming to be you and asked for my details,en,fraud_report
+R00728,عطني كشف حساب اخر ست شهور,gulf,statement
+R00729,How many instalments are left on my car finance? (BNPL),en,balance
+R00730,هويتي خلصت ابي ارفع الجديدة,gulf,update_documents
+R00731,ابغى اخلص من التمويل كله (قسّطها),gulf,early_settlement
+R00732,لا أستطيع سداد القسط هذا الشهر، ما الحل؟,msa,reschedule
+R00733,أرغب في الاستعلام عن رصيد تمويل المنشأة,msa,balance
+R00734,شكثر باقي علي,gulf,balance
+R00735,I need a detailed account statement,en,statement
+R00736,أريد الإبلاغ عن رابط احتيالي,msa,fraud_report
+R00737,ابي اقدم على التمويل العقاري,gulf,new_finance
+R00738,كم باقي من الاقساط؟ (قسّطها),gulf,balance
+R00739,ابغى تمويل جديد,gulf,new_finance
+R00740,أرغب في تخفيض القسط الشهري لـتمويل السيارة,msa,reschedule
+R00741,My request is late and I want to escalate,en,complaint
+R00742,احد يحاول ينصب علي باسمكم,gulf,fraud_report
+R00743,Can you tell me the balance left on the business finance?,en,balance
+R00744,لا أستطيع سداد القسط هذا الشهر، ما الحل؟,msa,reschedule
+R00745,ابغى اخر القسط شوي,gulf,reschedule
+R00746,هل يمكن تقسيط المتأخرات على عدة أشهر؟ (قسّطها),msa,reschedule
+R00747,ابي اقدم على التمويل العقاري,gulf,new_finance
+R00748,ابغى اخر القسط شوي,gulf,reschedule
+R00749,هويتي خلصت ابي ارفع الجديدة,gulf,update_documents
+R00750,aby asdd tmwyl alsyara kaml al7yn,arabizi,early_settlement
+R00751,أريد سداد التمويل الشخصي كاملًا قبل موعده,msa,early_settlement
+R00752,ابي جدول السداد حقي,gulf,statement
+R00753,Can you tell me the balance left on the personal finance?,en,balance
+R00754,وش شروط التمويل الشخصي (قسّطها),gulf,new_finance
+R00755,أشتبه في عملية تمويل لم أطلبها باسمي (قسّطها),msa,fraud_report
+R00756,Send me a statement for the last six months,en,statement
+R00757,What is the early settlement amount for my home finance?,en,early_settlement
+R00758,تغير جوالي ابي احدثه,gulf,update_documents
+R00759,عطني كشف حساب اخر ست شهور (قسّطها),gulf,statement
+R00760,لم يرد أحد على طلبي منذ أسبوع,msa,complaint
+R00761,وش شروط التمويل العقاري,gulf,new_finance
+R00762,أريد معرفة المبلغ المتبقي من تمويل السيارة,msa,balance
+R00763,I want a lower monthly payment on my personal finance,en,reschedule
+R00764,الموظف ما تعامل معي زين (قسّطها),gulf,complaint
+R00765,I want a lower monthly payment on my personal finance (BNPL),en,reschedule
+R00766,لا أستطيع سداد القسط هذا الشهر، ما الحل؟,msa,reschedule
+R00767,ابي اقدم على التمويل الشخصي (قسّطها),gulf,new_finance
+R00768,ابي اسكر الحساب نهائي (قسّطها),gulf,early_settlement
+R00769,Where do I upload the required documents?,en,update_documents
+R00770,وش رسوم السداد المبكر عندكم,gulf,early_settlement
+R00771,ابغى ورقة فيها كل الدفعات,gulf,statement
+R00772,أطلب تمديد مدة تمويل المنشأة,msa,reschedule
+R00773,هل يمكن معرفة المتبقي من أقساط التمويل الشخصي؟,msa,new_finance
+R00774,محد رد علي من اسبوع,gulf,complaint
+R00775,وصلني رابط غريب,gulf,fraud_report
+R00776,almw6'f ma t3aml m3y zyn,arabizi,complaint
+R00777,أريد معرفة المبلغ المتبقي من التمويل الشخصي,msa,balance
+R00778,أريد كشف حساب التمويل الشخصي لآخر ستة أشهر,msa,statement
+R00779,سُرقت هويتي وأخشى استخدامها في تمويل (قسّطها),msa,fraud_report
+R00780,"My instalment was deducted twice, refund it",en,complaint
+R00781,ما المستندات المطلوبة لطلب التمويل الشخصي؟,msa,new_finance
+R00782,My ID expired and I want to upload the new one (BNPL),en,early_settlement
+R00783,ابغى اغير عنواني (قسّطها),gulf,update_documents
+R00784,an59m mny algs6 mrtyn,arabizi,complaint
+R00785,I want to update my salary certificate,en,update_documents
+R00786,خدمتكم سيئة,gulf,complaint
+R00787,ابغى اخر القسط شوي,gulf,reschedule
+R00788,الموظف ما تعامل معي زين,gulf,complaint
+R00789,ما رسوم السداد المبكر؟ (قسّطها),msa,early_settlement
+R00790,واحد اتصل علي باسمكم وطلب بياناتي,gulf,fraud_report
+R00791,الراتب تاخر وش اسوي بالقسط (قسّطها),gulf,statement
+R00792,wdy anzl algs6 alshhry,arabizi,reschedule
+R00793,ابي اأجل قسط الشهر هذا (قسّطها),gulf,reschedule
+R00794,ابغى اخر القسط شوي,gulf,reschedule
+R00795,لم يرد أحد على طلبي منذ أسبوع,msa,complaint
+R00796,"My instalment was deducted twice, refund it",en,complaint
+R00797,عطني كشف حساب اخر ست شهور (قسّطها),gulf,statement
+R00798,رقمي تغير,gulf,update_documents
+R00799,قدامي كم قسط؟,gulf,balance

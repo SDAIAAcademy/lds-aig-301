@@ -1,0 +1,16 @@
+{
+ "vendor": {
+  "n": 3000,
+  "auc": 0.7859146262827243,
+  "accuracy": 0.7513333333333333,
+  "approval_rate": 0.707,
+  "self_employed_share": 0.06
+ },
+ "company": {
+  "n": 6000,
+  "auc": 0.765860052144742,
+  "accuracy": 0.7153333333333334,
+  "approval_rate": 0.6628333333333334,
+  "self_employed_share": 0.24533333333333332
+ }
+}
